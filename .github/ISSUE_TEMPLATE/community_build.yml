@@ -1,0 +1,27 @@
+name: Submit a community build
+description: Share your printer from the simulator (colors, mods, add-ons).
+title: "Build: "
+labels: ["community-build", "from-app"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name of your build
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Share link
+      description: In the simulator, open Cosmetics and features, then click "Share link".
+  - type: textarea
+    id: notes
+    attributes:
+      label: About the build
+      placeholder: Real printer or a plan? What did you change?
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Build summary
+      description: Size, board, probe, mods and add-ons. The Feedback page fills this in when you tick the box.
+      render: text

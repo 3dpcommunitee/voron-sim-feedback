@@ -1,0 +1,21 @@
+name: Request a printer or mod
+description: A printer, a toolhead, a probe, a board or a mod to add to the simulator.
+title: "Printer or mod: "
+labels: ["printer-or-mod", "from-app"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name of the printer or mod
+      placeholder: Voron Trident, Beacon, Nevermore StealthMax ...
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the project (CAD, STL, config)
+      description: We use only open files with a license that lets us use them.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why do you want it?
