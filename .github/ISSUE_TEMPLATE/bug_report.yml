@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thank you. Short is OK. Do not paste passwords, API keys or your real printer IP address.
-        Look at the known issues first: https://3dpcommunitee.github.io/voron-sim/#feedback/known
+        Look at the known issues first: https://communiteeprints.pages.dev/#feedback/known
   - type: textarea
     id: what
     attributes:
