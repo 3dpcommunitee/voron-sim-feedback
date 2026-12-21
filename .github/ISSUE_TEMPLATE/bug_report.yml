@@ -1,0 +1,35 @@
+name: Report a bug
+description: Something in the simulator does not work, or works wrong.
+title: "Bug: "
+labels: ["bug", "from-app"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Short is OK. Do not paste passwords, API keys or your real printer IP address.
+        Look at the known issues first: https://3dpcommunitee.github.io/voron-sim/#feedback/known
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Tell what you saw. Copy the error text if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+      placeholder: |
+        1. Open the Prepare tab
+        2. Click Slice
+        3. ...
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: The Feedback page in the simulator fills this in when you tick "Add diagnostics". Read it before you send.
+      render: text
