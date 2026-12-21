@@ -1,6 +1,6 @@
 # Voron Sim feedback
 
-This repo gets the reports from the **Feedback** page of [Voron Sim](https://3dpcommunitee.github.io/voron-sim/):
+This repo gets the reports from the **Feedback** page of [Voron Sim](https://communiteeprints.pages.dev/):
 bugs, feature requests, printer and mod requests, and community builds. It has no code.
 
 ## Send a report
@@ -12,7 +12,7 @@ You need a free GitHub account to send a report. Do not put passwords, API keys 
 
 ## Before you send
 
-Look at the [known issues](https://3dpcommunitee.github.io/voron-sim/#feedback/known) and the [roadmap](https://3dpcommunitee.github.io/voron-sim/#feedback/roadmap).
+Look at the [known issues](https://communiteeprints.pages.dev/#feedback/known) and the [roadmap](https://communiteeprints.pages.dev/#feedback/roadmap).
 
 ## For the team
 
