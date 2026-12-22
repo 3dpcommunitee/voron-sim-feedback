@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Help center
-    url: https://communiteeprints.pages.dev/#help
+    url: https://3dpcommunity.pages.dev/#help
     about: How to use the simulator and the download kit.
   - name: Known issues and roadmap
-    url: https://communiteeprints.pages.dev/#feedback/known
+    url: https://3dpcommunity.pages.dev/#feedback/known
     about: Problems we know about, and what comes next.

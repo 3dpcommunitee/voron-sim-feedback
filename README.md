@@ -1,6 +1,6 @@
 # 3DPCommunity Lab feedback
 
-This repo gets the reports from the **Feedback** page of [3DPCommunity Lab](https://communiteeprints.pages.dev/):
+This repo gets the reports from the **Feedback** page of [3DPCommunity Lab](https://3dpcommunity.pages.dev/):
 bugs, feature requests, printer and mod requests, and community builds. It has no code.
 
 3DPCommunity Lab is the simulation, training and engineering tool of **3DPCommunity**. (The repository name still says `voron-sim`. This is on purpose, so that old links keep working.)
@@ -15,7 +15,7 @@ You need a free GitHub account to send a report. Do not put passwords, API keys 
 
 ## Before you send
 
-Look at the [known issues](https://communiteeprints.pages.dev/#feedback/known) and the [roadmap](https://communiteeprints.pages.dev/#feedback/roadmap).
+Look at the [known issues](https://3dpcommunity.pages.dev/#feedback/known) and the [roadmap](https://3dpcommunity.pages.dev/#feedback/roadmap).
 
 ## For the team
 
