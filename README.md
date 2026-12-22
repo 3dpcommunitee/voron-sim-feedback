@@ -1,7 +1,10 @@
-# Voron Sim feedback
+# 3DPCommunity Lab feedback
 
-This repo gets the reports from the **Feedback** page of [Voron Sim](https://communiteeprints.pages.dev/):
+This repo gets the reports from the **Feedback** page of [3DPCommunity Lab](https://communiteeprints.pages.dev/):
 bugs, feature requests, printer and mod requests, and community builds. It has no code.
+
+3DPCommunity Lab is the simulation, training and engineering tool of **3DPCommunity**. (The repository name still says `voron-sim`. This is on purpose, so that old links keep working.)
+This project is not made by or connected to Voron Design.
 
 ## Send a report
 
